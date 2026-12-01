@@ -1,6 +1,12 @@
 # Tech Brief — Archive
 
-<sub>167 daily digests archived · newest first.</sub>
+<sub>168 daily digests archived · newest first.</sub>
+
+### December 2026
+
+| Date | Day | |
+|:--|:--|--:|
+| `2026-12-01` | Tuesday | [Read →](2026-12-01.md) |
 
 ### November 2026
 
