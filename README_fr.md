@@ -8,37 +8,35 @@
 > _Mis à jour 2×/jour · archive complète conservée dans le dépôt._
 > 🇬🇧 [English version](README.md)
 
-### Dernier digest — 2026-12-02
-<sub>mis à jour le 2 décembre 2026 à 12:01</sub>
+### Dernier digest — 2026-12-03
+<sub>mis à jour le 3 décembre 2026 à 12:01</sub>
 
-## Modèles d'IA et outillage LLM
+## Sécurité et cryptographie post-quantique
 
-- Amazon a publié Ergo, un modèle à poids ouverts de 1,1 T de paramètres, utilisant 55 B de paramètres par token et prenant en charge jusqu'à 1 M de tokens de contexte <sup>[1](<https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/>)</sup>. Artificial Analysis lui attribue un score de 38 sur son Intelligence Index, le plus élevé parmi les modèles à poids ouverts américains de sa comparaison, juste derrière Kimi K3.1 Pro <sup>[1](<https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/>)</sup>.
-- Ergo égale GPT-6.1 Terra en raisonnement moyen sur l'indice global, mais produit environ 139 K tokens de sortie par tâche contre environ 11 K pour Terra <sup>[1](<https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/>)</sup>.
-- AWS annonce plus de 400 tokens de sortie par seconde sur Trainium3 pour Ergo, au tarif de 1 $ par million de tokens d'entrée et 3 $ par million de tokens de sortie sur Bedrock <sup>[1](<https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/>)</sup>.
-- Une version Turbo en préversion limitée annonce 2 200 tokens de sortie par seconde sur Trainium3SR, une configuration d'inférence désagrégée avec une puce à base de SRAM <sup>[1](<https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/>)</sup>.
-- FrontierCS 2 est un benchmark de 48 tâches de R&D ouvertes réparties dans 13 domaines de l'informatique, chacune construite à partir d'un article publié dont la contribution clé a été retirée <sup>[2](<http://bair.berkeley.edu/blog/2026/12/02/fcs2/>)</sup>. Les agents disposent de cinq heures et d'une seule tentative pour battre le code des auteurs sur des charges de travail retenues <sup>[2](<http://bair.berkeley.edu/blog/2026/12/02/fcs2/>)</sup>.
-- Sur FrontierCS 2, Claude Opus 5.5 est en tête avec 28 tâches réussies sur 48 (58 %), suivi de Gemini 4 Carbon et Gemini 4 Argon à 26 <sup>[2](<http://bair.berkeley.edu/blog/2026/12/02/fcs2/>)</sup>.
+- La NSA a demandé aux propriétaires et aux fournisseurs des systèmes de sécurité nationale américains d'accélérer « immédiatement » leur migration vers la cryptographie post-quantique, en invoquant des découvertes que des laboratoires d'IA de pointe ont divulguées en privé au sujet de la cryptographie utilisée aujourd'hui <sup>[1](<https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/>)</sup>.
+- Cet avertissement est intervenu juste après l'article de l'équipe CIRG d'Anthropic sur la cryptographie basée sur les réseaux (lattice cryptography), bien que le PDG de Cloudflare, Matthew Prince, affirme que les deux sujets n'ont aucun lien <sup>[1](<https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/>)</sup>.
+- Prince a déclaré que Cloudflare avait été informée de quelque chose de significatif et a exhorté les systèmes de chiffrement à adopter les normes post-quantiques, qu'il a suggéré d'appeler plus justement normes « post-IA » <sup>[2](<https://simonwillison.net/2026/Dec/3/matthew-prince/>)</sup>.
+- Cette démarche fait suite à une déclaration conjointe d'Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI et Oracle sur la transition vers la cryptographie post-quantique <sup>[2](<https://simonwillison.net/2026/Dec/3/matthew-prince/>)</sup>.
 
-## Outils pour développeurs et génie logiciel
+## Modèles et IA embarquée
 
-- Windsurf 3.16.11 permet aux administrateurs de restreindre l'onglet navigateur intégré et l'onglet Preview aux sites approuvés via le paramètre d'équipe « Browser tab » <sup>[3](<https://docs.devin.ai/desktop/changelog#v3-16-11>)</sup>.
-- Devin Local peut désormais demander l'autorisation d'ajouter un autre dossier à une session, comme un git worktree créé en dehors de l'espace de travail <sup>[3](<https://docs.devin.ai/desktop/changelog#v3-16-11>)</sup>.
-- Devin Local charge désormais en priorité les compétences, règles et hooks au niveau système depuis le répertoire système de Devin, avec un repli sur l'ancien répertoire Windsurf <sup>[3](<https://docs.devin.ai/desktop/changelog#v3-16-11>)</sup>.
+- Hugging Face a publié VisionPsy2, un article sur le repoussement de la frontière des modèles vision-langage de moins d'un milliard de paramètres destinés à l'embarqué, construit sur Qwen3.5-0.8B <sup>[3](<https://huggingface.co/blog/qvac/visionpsy2-blog>)</sup>.
 
-## Outillage de données
+## Données et IA pour la science
 
-- Datasette 1.0a46 ajoute l'import de gros fichiers CSV et TSV via le navigateur : les fichiers sont diffusés en flux, analysés côté client puis envoyés à l'API d'insertion par lots <sup>[4](<https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/>), [5](<https://simonwillison.net/2026/Dec/1/datasette-2/>)</sup>.
-- Dans une démonstration, 26 000 lignes de données iNaturalist ont été importées en quelques secondes <sup>[4](<https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/>)</sup>.
-- La même version affiche désormais, sur les pages de lignes, les lignes entrantes liées par clé étrangère many-to-one <sup>[5](<https://simonwillison.net/2026/Dec/1/datasette-2/>)</sup>.
+- Sri Kosuri, PDG d'Octant, soutient que les LLM pourraient apprendre la méthode scientifique, y compris le choix de la prochaine expérience, avant de comprendre la biologie cellulaire, et explique comment OpenADMET utilise des données en aveugle pour évaluer les modèles de découverte de médicaments <sup>[4](<https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/>)</sup>.
+
+## Outils pour développeurs
+
+- Datasette Charts est un nouveau plugin pour Datasette qui suggère automatiquement des graphiques selon la forme de vos données, couvrant les cartes, les courbes, les histogrammes, les cartes de chaleur calendaires et les boîtes à moustaches <sup>[5](<https://simonwillison.net/2026/Dec/2/datasette-charts/>)</sup>.
 
 ## Sources
 
-1. [\[AINews\] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?](<https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/>) — _latent.space_
-2. [Delete the Paper, Beat the Authors: Introducing FrontierCS 2](<http://bair.berkeley.edu/blog/2026/12/02/fcs2/>) — _bair.berkeley.edu_
-3. [Windsurf 3.16.11](<https://docs.devin.ai/desktop/changelog#v3-16-11>) — _windsurf changelog_
-4. [Large CSV imports in Datasette (Datasette Advent Day 1)](<https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/>) — _simonwillison.net_
-5. [datasette 1.0a46](<https://simonwillison.net/2026/Dec/1/datasette-2/>) — _simonwillison.net_
+1. [\[AINews\] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now](<https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/>) — _latent.space_
+2. [Quoting Matthew Prince](<https://simonwillison.net/2026/Dec/3/matthew-prince/>) — _simonwillison.net_
+3. [VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs](<https://huggingface.co/blog/qvac/visionpsy2-blog>) — _huggingface.co_
+4. [🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant](<https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/>) — _latent.space_
+5. [Datasette Charts: Datasette Advent Day 2](<https://simonwillison.net/2026/Dec/2/datasette-charts/>) — _simonwillison.net_
 
 
 ## Archive récente
