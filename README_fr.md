@@ -8,35 +8,39 @@
 > _Mis à jour 2×/jour · archive complète conservée dans le dépôt._
 > 🇬🇧 [English version](README.md)
 
-### Dernier digest — 2026-12-03
-<sub>mis à jour le 3 décembre 2026 à 12:01</sub>
+### Dernier digest — 2026-12-04
+<sub>mis à jour le 4 décembre 2026 à 12:01</sub>
 
-## Sécurité et cryptographie post-quantique
+## Infrastructure et modèles d'IA
 
-- La NSA a demandé aux propriétaires et aux fournisseurs des systèmes de sécurité nationale américains d'accélérer « immédiatement » leur migration vers la cryptographie post-quantique, en invoquant des découvertes que des laboratoires d'IA de pointe ont divulguées en privé au sujet de la cryptographie utilisée aujourd'hui <sup>[1](<https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/>)</sup>.
-- Cet avertissement est intervenu juste après l'article de l'équipe CIRG d'Anthropic sur la cryptographie basée sur les réseaux (lattice cryptography), bien que le PDG de Cloudflare, Matthew Prince, affirme que les deux sujets n'ont aucun lien <sup>[1](<https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/>)</sup>.
-- Prince a déclaré que Cloudflare avait été informée de quelque chose de significatif et a exhorté les systèmes de chiffrement à adopter les normes post-quantiques, qu'il a suggéré d'appeler plus justement normes « post-IA » <sup>[2](<https://simonwillison.net/2026/Dec/3/matthew-prince/>)</sup>.
-- Cette démarche fait suite à une déclaration conjointe d'Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI et Oracle sur la transition vers la cryptographie post-quantique <sup>[2](<https://simonwillison.net/2026/Dec/3/matthew-prince/>)</sup>.
+- Cognition a levé plus de 3 milliards de dollars à une valorisation de 78 milliards de dollars, contre 48 milliards en septembre ; son chiffre d'affaires annualisé est passé d'environ 900 millions à plus de 1,4 milliard de dollars, et le nombre quotidien de PR fusionnées via Devin a augmenté de 95 % <sup>[1](<https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/>)</sup>.
+- Baseten a levé 3 milliards de dollars à une valorisation de 30 milliards de dollars, en deux tranches, et indique que son chiffre d'affaires annualisé a triplé depuis sa dernière levée <sup>[1](<https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/>)</sup>.
+- Amazon présente Trainium4 comme offrant sa pleine valeur pour l'IA en 4 bits, et indique que des agents d'IA ont mené des centaines d'expériences d'optimisation de la consommation électrique en parallèle, réduisant une tâche de mise au point de puce qui prenait des mois à moins d'une semaine <sup>[2](<https://www.amazon.science/blog/aws-trainium4-delivers-the-full-value-of-4-bit-ai-with-almost-nothing-wasted>)</sup>.
 
-## Modèles et IA embarquée
+## Outils pour développeurs et agents de codage IA
 
-- Hugging Face a publié VisionPsy2, un article sur le repoussement de la frontière des modèles vision-langage de moins d'un milliard de paramètres destinés à l'embarqué, construit sur Qwen3.5-0.8B <sup>[3](<https://huggingface.co/blog/qvac/visionpsy2-blog>)</sup>.
+- L'authentification serveur à serveur de Copilot est désormais généralement disponible : les services construits avec le SDK Copilot peuvent utiliser des jetons d'installation GitHub App à courte durée de vie, la consommation étant facturée à l'organisation où l'application est installée <sup>[3](<https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/>)</sup>.
+- La revue de code Copilot ajoute désormais en préversion publique des analyses de vulnérabilités des dépendances et de conformité des licences, signalant les paquets à risque dans la pull request qui les ajoute <sup>[4](<https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/>)</sup>.
+- La page Overview des pull requests a gagné la possibilité de retirer une PR de la file de fusion depuis l'en-tête, ainsi qu'un comportement plus clair concernant l'état de préparation à la revue et la confirmation de fusion <sup>[5](<https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview/>)</sup>.
 
-## Données et IA pour la science
+## Sécurité et analyse statique
 
-- Sri Kosuri, PDG d'Octant, soutient que les LLM pourraient apprendre la méthode scientifique, y compris le choix de la prochaine expérience, avant de comprendre la biologie cellulaire, et explique comment OpenADMET utilise des données en aveugle pour évaluer les modèles de découverte de médicaments <sup>[4](<https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/>)</sup>.
+- CodeQL 2.27.5 ajoute la détection de la désérialisation non sûre en Rust et suit les entrées des serveurs MCP en JavaScript, TypeScript et Python <sup>[6](<https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/>)</sup>.
+- CodeQL 2.27.6 met à jour le JDK embarqué vers Temurin jdk-25.0.5.1+2 pour atténuer Java4Shell (CVE-2026-114938) <sup>[6](<https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/>)</sup>.
 
-## Outils pour développeurs
+## Agents et outils pratiques
 
-- Datasette Charts est un nouveau plugin pour Datasette qui suggère automatiquement des graphiques selon la forme de vos données, couvrant les cartes, les courbes, les histogrammes, les cartes de chaleur calendaires et les boîtes à moustaches <sup>[5](<https://simonwillison.net/2026/Dec/2/datasette-charts/>)</sup>.
+- Lauren Tan et Matt Palmer présentent Grok Bot 1.0, un bot qui rejoint les fils Slack et les réunions et reprend le travail ensuite, grâce à un accès aux bases de connaissances de l'équipe <sup>[7](<https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/>)</sup>.
 
 ## Sources
 
-1. [\[AINews\] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now](<https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/>) — _latent.space_
-2. [Quoting Matthew Prince](<https://simonwillison.net/2026/Dec/3/matthew-prince/>) — _simonwillison.net_
-3. [VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs](<https://huggingface.co/blog/qvac/visionpsy2-blog>) — _huggingface.co_
-4. [🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant](<https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/>) — _latent.space_
-5. [Datasette Charts: Datasette Advent Day 2](<https://simonwillison.net/2026/Dec/2/datasette-charts/>) — _simonwillison.net_
+1. [\[AINews\] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!](<https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/>) — _latent.space_
+2. [AWS Trainium4 delivers the full value of 4-bit AI, with almost nothing wasted](<https://www.amazon.science/blog/aws-trainium4-delivers-the-full-value-of-4-bit-ai-with-almost-nothing-wasted>) — _amazon.science_
+3. [GitHub Copilot server-to-server authentication is now generally available](<https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/>) — _github.blog_
+4. [Copilot code review: Dependency vulnerability and license compliance scans](<https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/>) — _github.blog_
+5. [Pull request Overview updates for comments and reviews](<https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview/>) — _github.blog_
+6. [CodeQL 2.27.5/6 improves precision and updates bundled JDK](<https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/>) — _github.blog_
+7. [Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI](<https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/>) — _latent.space_
 
 
 ## Archive récente
@@ -45,6 +49,7 @@ _Un fichier par jour — les 14 derniers sont affichés ci‑dessous._
 
 | Date | Jour | |
 |:--|:--|--:|
+| `2026-12-04` | Vendredi | [Lire →](news/fr/2026-12-04.md) |
 | `2026-12-03` | Jeudi | [Lire →](news/fr/2026-12-03.md) |
 | `2026-12-02` | Mercredi | [Lire →](news/fr/2026-12-02.md) |
 | `2026-12-01` | Mardi | [Lire →](news/fr/2026-12-01.md) |
@@ -58,9 +63,8 @@ _Un fichier par jour — les 14 derniers sont affichés ci‑dessous._
 | `2026-11-22` | 🗓️ Récap hebdo | [Lire →](news/fr/2026-11-22.md) |
 | `2026-11-21` | Samedi | [Lire →](news/fr/2026-11-21.md) |
 | `2026-11-20` | Vendredi | [Lire →](news/fr/2026-11-20.md) |
-| `2026-11-19` | Jeudi | [Lire →](news/fr/2026-11-19.md) |
 
-<sub>[Parcourir toute l’archive (170) →](news/fr/)</sub>
+<sub>[Parcourir toute l’archive (171) →](news/fr/)</sub>
 
 ---
 <sub>Généré automatiquement 2×/jour · source : [veille en direct](https://baptisteblouin.fr/veille.html)</sub>
