@@ -127,6 +127,7 @@ _Un fichier par jour — les 14 derniers sont affichés ci‑dessous._
 
 | Date | Jour | |
 |:--|:--|--:|
+| `2026-12-07` | Lundi | [Lire →](news/fr/2026-12-07.md) |
 | `2026-12-06` | 🗓️ Récap hebdo | [Lire →](news/fr/2026-12-06.md) |
 | `2026-12-05` | Samedi | [Lire →](news/fr/2026-12-05.md) |
 | `2026-12-04` | Vendredi | [Lire →](news/fr/2026-12-04.md) |
@@ -140,9 +141,8 @@ _Un fichier par jour — les 14 derniers sont affichés ci‑dessous._
 | `2026-11-25` | Mercredi | [Lire →](news/fr/2026-11-25.md) |
 | `2026-11-24` | Mardi | [Lire →](news/fr/2026-11-24.md) |
 | `2026-11-23` | Lundi | [Lire →](news/fr/2026-11-23.md) |
-| `2026-11-22` | 🗓️ Récap hebdo | [Lire →](news/fr/2026-11-22.md) |
 
-<sub>[Parcourir toute l’archive (173) →](news/fr/)</sub>
+<sub>[Parcourir toute l’archive (174) →](news/fr/)</sub>
 
 ---
 <sub>Généré automatiquement 2×/jour · source : [veille en direct](https://baptisteblouin.fr/veille.html)</sub>
