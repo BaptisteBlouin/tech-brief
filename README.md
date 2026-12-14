@@ -207,6 +207,7 @@ _One file per day — the latest 14 are shown below._
 
 | Date | Day | |
 |:--|:--|--:|
+| `2026-12-13` | 🗓️ Weekly recap | [Read →](news/en/2026-12-13.md) |
 | `2026-12-12` | Saturday | [Read →](news/en/2026-12-12.md) |
 | `2026-12-11` | Friday | [Read →](news/en/2026-12-11.md) |
 | `2026-12-10` | Thursday | [Read →](news/en/2026-12-10.md) |
@@ -220,9 +221,8 @@ _One file per day — the latest 14 are shown below._
 | `2026-12-01` | Tuesday | [Read →](news/en/2026-12-01.md) |
 | `2026-11-29` | 🗓️ Weekly recap | [Read →](news/en/2026-11-29.md) |
 | `2026-11-28` | Saturday | [Read →](news/en/2026-11-28.md) |
-| `2026-11-27` | Friday | [Read →](news/en/2026-11-27.md) |
 
-<sub>[Browse the full archive (178) →](news/en/)</sub>
+<sub>[Browse the full archive (179) →](news/en/)</sub>
 
 ---
 <sub>Auto‑generated twice a day · source: [live tech‑watch](https://baptisteblouin.fr/veille.en.html)</sub>
