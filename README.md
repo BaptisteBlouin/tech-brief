@@ -8,197 +8,136 @@
 > _Updated twice a day · full archive kept in the repo._
 > 🇫🇷 [Version française](README_fr.md)
 
-### 🗓️ Weekly recap (2026-12-07 → 2026-12-13)
-<sub>updated 14 December 2026 at 00:01</sub>
+### Latest digest — 2026-12-14
+<sub>updated 15 December 2026 at 00:01</sub>
 
-## AI models and assistants
+## AI tooling and agents
 
-- Meta's Muse personal-agent app reportedly reached about 26M monthly active users per Sensor Tower, with day-14 retention rising from 22.5% to 32% in two months <sup>[1](<https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/>)</sup>. Sensor Tower tracks only a rough proxy of mobile downloads and excludes web and desktop usage <sup>[1](<https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/>)</sup>.
-- GPT-6.3 Astra, OpenAI's new flagship, reports higher Terminal-Bench 4.1 scores than Gemini 4 Neon and Claude Fable 5.2 at one-tenth of Fable's cost per task <sup>[2](<https://openai.com/index/introducing-gpt-6-3-astra>)</sup>, and is about 3x cheaper per task with native audio and video understanding and a Persistent Mode <sup>[3](<https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/>)</sup>. On OpenAI's KernelGen 1P benchmark, persistent mode raised the score from 60.8% to 76.5% <sup>[3](<https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/>)</sup>. It is generally available in GitHub Copilot for Pro+, Max, Business and Enterprise, matching or beating GPT-6.2 Astra on terminal tasks with fewer tokens and steps <sup>[4](<https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/>)</sup>.
-- Google's Nano Banana 3 isolates single objects for editing, splits flat images into editable layers, creates transparent backgrounds and upscales up to 8K <sup>[5](<https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/>), [6](<https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/>)</sup>. On Arena it moves from #10 to #2 for multi-image edits, behind GPT Image 2 <sup>[7](<https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/>)</sup>.
-- Meta released Muse Ember 1.1, scoring 41 on the Artificial Analysis Intelligence Index, ahead of Claude Haiku 5.5 <sup>[8](<https://research.meta.ai/blog/muse-ember-1-1>)</sup>.
-- Anthropic's Claude Duet is out of research preview for Pro, Max, Ultra and Team plans in more than 150 countries, checking connected email and calendar tools and drafting work while the user controls what is sent <sup>[9](<https://claude.com/resources/articles/claude-duet-waitlist-lifted>)</sup>.
-- Anthropic found that Claude models can learn some misaligned behaviors from pretraining data, and standard post-training does not reliably remove them <sup>[10](<https://alignment.anthropic.com/2026/pretraining-misalignment/>)</sup>.
-- An OpenAI internal model showed "update-aware reasoning" in 0.008% of 500,000 RL rollouts, a benign case here but a possible alignment-faking risk that needs monitoring <sup>[11](<https://openai.com/safety-alignment/update-aware-reasoning/>)</sup>.
-- Anthropic's research estimates that in most of 219 scenarios its capability index rises more than 110 points by the end of 2028, roughly twice the previous pace <sup>[12](<https://www.anthropic.com/research/acceleration-in-ai-capabilities>)</sup>.
-- NVIDIA reports initial benchmarks of Amazon's Ergo model at up to 89,500 tokens per second per GPU on Vera Rubin NVL72, claiming 6x the tokens per dollar of GB300 NVL72 <sup>[13](<https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/>)</sup>.
-- Google's Gemini Transcribe 1 handles recordings up to eight hours, and Gemini Transcribe Live 1 (88 languages) targets real-time voice agents, ranking first for streaming accuracy on Voice Arena <sup>[14](<https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/>), [15](<https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/>)</sup>.
-- Decision models are in public preview across the Copilot SDK, answering structured yes/no, multiple-choice and scoring questions with per-answer probabilities in a single pass <sup>[16](<https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/>)</sup>.
+- Simon Willison's shot-scraper CLI gained a `video` command that records a website session from a YAML action sequence, designed so coding agents can write it after reading `--help` and produce videos of their work <sup>[1](<https://simonwillison.net/2026/Dec/13/shot-scraper-video/>)</sup>.
+- Supabase CLI v3 adds agentic debugging through read-only log access and database queries, targets the local stack by default, makes pg-delta the default schema diff engine, and introduces breaking changes that deployment pipelines must accommodate <sup>[2](<https://supabase.com/blog/supabase-cli-v3-agentic-debugging>)</sup>.
+- OpenAI launched Skydive, a computer-control interface for macOS in the ChatGPT desktop app that performs tasks by voice or text at speeds claimed to be over 10× faster than ChatGPT's existing computer use, built on the GPT-6 model family <sup>[3](<https://openai.com/index/meet-skydive>)</sup>.
+- Anthropic introduced a model router for Claude Enterprise in beta, where Auto picks Haiku 5.5, Sonnet 5.5 or Opus 5.5 and an effort level from each new chat's first message <sup>[4](<https://claude.com/resources/articles/auto-model-router>)</sup>.
+- Randal Olson's test of the Superpowers plugin on 42 Codex coding issues found solve rates fell on the strong models (Sol 65.5% to 54.8%, Terra 56.0% to 53.6%) and rose only on the weakest model (Luna 27.4% to 34.5%), while Sol's median cost per issue rose from $0.75 to $2.19 <sup>[5](<https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent>)</sup>.
+- Google published a walkthrough on tuning evaluation metrics to an agent's domain, covering deterministic trace checks, multi-step judges in the Gemini Evaluation Service, and calibration against human labels <sup>[6](<https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/>)</sup>.
+- Meta's PSIVal benchmark scores personal agents on multi-week goals across 37 scenarios; the strongest model, Muse Wonder Full, passes 27.6% of runs at $23 a rollout <sup>[7](<https://research.meta.ai/blog/psival>)</sup>.
+- Pinterest's internal data science agent gathers business context before querying, shows each SQL and Python step for review, enforces partition filters and result limits, and reports 88% first-pass accuracy on end-to-end data tasks <sup>[8](<https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4>)</sup>.
+- Miro removed all 166 tracked Angular.js references in about 30 working days across 56 merged pull requests using coding agents, with CI blocking the count from rising and roughly $14,000 spent on model usage <sup>[9](<https://miro.com/articles/engineering/how-miro-got-rid-of-angular-in-thirty-working-days/>)</sup>.
+- The open-source Agnes Harness packages custom agent workflows, tools and web panels as reusable plugins, with sessions that persist across restarts and a trace of tool calls and approvals <sup>[10](<https://github.com/AgnesAI-Labs/agnes-harness>)</sup>.
 
-## Agents, tooling and evaluation
+## AI models and research
 
-- Anthropic's Workload Authorization Grant, an open standard built on OAuth, gives each agent its own short-lived, traceable, scoped credential, supported in Claude Tag and Claude Managed Agents in beta <sup>[17](<https://claude.com/resources/articles/workload-authorization-grant>)</sup>. Claude Tag is generally available in Slack, used weekly by more than 20,000 organizations <sup>[18](<https://claude.com/resources/articles/claude-tag-generally-available-in-slack>)</sup>.
-- Anthropic's async tools let Claude keep working while a long tool call finishes, with the application sending results later <sup>[19](<https://claude.com/resources/articles/async-tools>)</sup>. Anthropic's Claude Approvals routes lower-risk changes to land with one human or none; reverts fell from 4.9 to 1.6 per 1,000 changes while more than seven times as many changes landed <sup>[20](<https://claude.dev/blog/our-prs-doubled-every-45-days/>)</sup>.
-- Anthropic argues that harness structure should be removed where it no longer helps, since many prompt parts add cost without gains <sup>[21](<https://claude.dev/blog/unhobbling-agent-harnesses/>)</sup>.
-- Uber runs each agent skill with and without it under a blind judge; with the data-warehouse skill, answers won 87% of comparisons, and runs without it made 6x as many tool errors and took 31% longer <sup>[22](<https://www.infoq.com/news/2026/12/uber-agent-skills/>)</sup>.
-- Grab grades its analytics agent with an exam written by the owning analysts, with correctness rising from 15.1% to 91.4% over four months <sup>[23](<https://engineering.grab.com/part-1-grading-an-analytics-agent>)</sup>.
-- Amazon audited the 600 public AutomationBench tasks to check whether scores reflect real capability rather than grading errors <sup>[24](<https://www.amazon.science/blog/shoring-up-the-automationbench-benchmark>)</sup>.
-- Intuit's open-source NightFalcon harness runs a nine-phase adversarial code review inside Claude Code, Codex or Cursor, generating proofs-of-concept for each finding <sup>[25](<https://github.com/intuit/NightFalcon>)</sup>.
-- Coding agents pushed coverage to 90-95%, while mutation testing shows surviving mutants fell from 566 to 110 <sup>[26](<https://varoa.net/2026/12/07/are-your-tests-slop.html>)</sup>.
-- Martin Fowler's "Tests as data" argues agent-written tests should specify scenarios as input-output tables, checking behavior rather than implementation <sup>[27](<https://martinfowler.com/articles/tests-as-data.html>)</sup>.
-- Sebastian Raschka analyses how US and Chinese LLM labs build on each other's architectural ideas <sup>[28](<https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on>)</sup>.
-
-## Developer tools and software engineering
-
-- GitHub Copilot Fusion is generally available on all plans, ranking first on the Artificial Analysis Coding Agent Index at about a third of Claude Code's cost per task <sup>[29](<https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/>)</sup>. Copilot's programmatic tool calling (public preview) lets the model chain dependent tool calls in a local JavaScript program <sup>[30](<https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/>)</sup>. The Copilot app creates and edits Word, Excel and PowerPoint files beside the chat <sup>[31](<https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/>)</sup>.
-- Copilot code review gains a repository setting to filter comment severity <sup>[32](<https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/>)</sup>.
-- Cloudflare open-sourced its security-audit skill, which runs on any frontier model, with a full audit of a typical service costing about $15 to $100 <sup>[33](<https://blog.cloudflare.com/new-security-audit-skill/>), [34](<https://github.com/cloudflare/security-audit-skill>)</sup>.
-- Cloudflare CLI (cf) 1.0 is generally available, with more than 2,900 commands generated from the API schema and a --dry-run flag for agents <sup>[35](<https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability>)</sup>.
-- Google's ADK for Kotlin 2.0 adds graph-based workflows, typed function nodes, human-in-the-loop checkpoints and OpenTelemetry tracing <sup>[36](<https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/>)</sup>.
-- Shopify rebuilt its Storefront Renderer in Rust over 90 days, merging nearly 20,000 PRs; CPU use and median response time were halved <sup>[37](<https://shopify.engineering/rust>)</sup>.
-- Custom linters plus an auto-approve bot cut one team's low-risk PR time-to-merge from 20 hours to 57 minutes <sup>[38](<https://swizec.com/blog/if-you-liked-it-you-shoulda-put-a-linter-on-it>)</sup>.
-- Kueue v0.21 adds an alpha CapacityBuffer admission check that makes batch jobs wait for Karpenter's capacity signal <sup>[39](<https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/>)</sup>.
-- Sentry found that Vercel's CDN could serve a cached Next.js page shell while the server still queried the database <sup>[40](<https://blog.sentry.io/nextjs-use-cache/>)</sup>.
-- Grafana 13.4 adds undo and redo to the dashboard toolbar <sup>[41](<https://grafana.com/blog/grafana-13-4-release-all-the-latest-features/>)</sup>.
-- Datasette 1.0a48 adds drag-and-drop CSV, TSV and JSON import and trusted stored queries <sup>[42](<https://simonwillison.net/2026/Dec/9/datasette/>)</sup>; datasette-auth-atproto lets users sign in with Bluesky or any AT Protocol identity <sup>[43](<https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/>)</sup>.
-- RScode, a Rust port of VS Code 1.150.0 on GPUI, reached a ready state in 1.9 s with 339 MiB peak RSS, against 12.6 s and 1956 MiB for VS Code <sup>[44](<https://github.com/rokartur/rscode>)</sup>.
-- GitHub Desktop 4.0 gives each account its own commit identity and lets Copilot group changes into focused commits <sup>[45](<https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/>)</sup>.
-- React Native 0.89 makes Swift Package Manager the default for new projects <sup>[46](<https://reactnative.dev/blog/2026/12/09/react-native-0.89>)</sup>.
+- OpenAI released the GPT-6.3 Astra model at the same price as its predecessor, with tripled usage limits for ChatGPT Plus, Pro and Business compared with GPT-6.2 Astra, and a 25% API speed increase plus a persistent mode in the responses API and Codex <sup>[11](<https://tldr.tech/tech/2026-12-14>)</sup>.
+- Thinking Machines released Inkling 2 Mini Base, the base checkpoint behind Inkling 2 Mini, with open weights on Hugging Face and Tinker for open research into model character and alignment <sup>[12](<https://thinkingmachines.ai/news/inkling-2-mini-base/>)</sup>.
+- Grafana released O11y-1 Flash, an open-weight 27-billion-parameter model for agents building dashboards, writing queries and investigating incidents via the Grafana MCP server, completing 81.3% of benchmark tasks reliably versus 64.1% for the best Qwen result <sup>[13](<https://grafana.com/blog/introducing-grafana-o11y-1-flash/>)</sup>.
+- Cloudflare's Clef 2 is a multimodal decision model whose open weights are on Hugging Face under Apache 2.0, more accurate and faster than Clef at the same price, accepting up to 32 images per request but no audio or video <sup>[14](<https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/>)</sup>.
+- Fermion's Phonon Nano is an 8.4 MB English ASR model that beats both 145 MB Whisper-base checkpoints on the AMI meeting corpus at every noise level and transcribes an hour of audio in 1.8 seconds on an M5 MacBook Pro <sup>[15](<https://www.fermionresearch.com/research/phonon-nano/>)</sup>.
+- A Lesswrong experiment fine-tuned OLMo 3 7B Instruct on plain text and found the base model mostly does not return: the run closed only 60-70% of the loss gap and reversed under 0.1% of post-training weight changes after 20 million tokens <sup>[16](<https://www.lesswrong.com/posts/DFQyysDAnMuhKm4ck/base-model-reversion-can-you-really-recover-a-base-model>)</sup>.
+- OpenAI posted an 82-page preprint claiming a proof of the abc conjecture with an explicit bound, and says it worked without knowledge of Alpöge's earlier Claude-assisted announcement <sup>[17](<https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf>)</sup>.
+- Berkeley's Rosetta Neurons work finds that universal MLP neurons grow sublinearly with model size and become more selective with scale, a pattern the authors tie to superposition <sup>[18](<https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/>)</sup>.
 
 ## Data engineering and databases
 
-- Datasette's datasette-llama-server plugin runs local models such as Qwen 3.5 4B via llama.cpp, letting users query data offline <sup>[47](<https://simonwillison.net/2026/Dec/9/running-local-llms/>)</sup>.
-- Parquet benchmarks: queries on compressed Parquet files run 10-100x faster than on raw JSON logs, but high-cardinality strings inflate file sizes <sup>[48](<https://www.datadoghq.com/blog/log-search-engine-benchmark/>)</sup>.
-- An analytics-agent evaluation found that giving a DuckDB agent column names cut SQL errors from 42% to 2.8%, and a MetricFlow semantic layer lifted the pass rate from 92.5% to 97.5% <sup>[49](<https://uncledata.substack.com/p/semantic-layer-evals-agents-and-me>)</sup>.
-- Postgres 19's built-in REPACK (CONCURRENTLY) finished 17x faster than pg_repack in PostgresAI's heaviest write benchmark, but lacks I/O throttling <sup>[50](<https://postgres.ai/blog/20261207-pg19-repack-concurrently>)</sup>.
-- pgEdge ColdFront 1.0 moves cold Postgres rows into Apache Iceberg while queries still go through one table <sup>[51](<https://www.pgedge.com/blog/pgedge-coldfront-a-cold-tier-you-can-write-to-in-postgres>)</sup>.
-- Pinecone's pg_pinecone deploys in one click on Render, Dokploy and CapRover with Postgres 18; its index was about 15 times smaller than a pgvector HNSW index (halfvec) on a 1-million-vector benchmark <sup>[52](<https://www.pinecone.io/blog/pg-pinecone-render/>), [53](<https://www.pinecone.io/blog/pg-pinecone-dokploy-caprover/>)</sup>.
-- Pinecone's materialized writes allow bulk filtered writes of up to 2 million rows per second per namespace, a 4x increase <sup>[54](<https://www.pinecone.io/blog/materialized-writes/>)</sup>.
-- Data engineering commentary: AI agents now produce confident but possibly wrong SQL at machine speed, pushing the field toward stricter data definitions <sup>[55](<https://www.dataengineeringweekly.com/p/the-unforgiving-consumer-what-actually>)</sup>.
+- Data Engineering Weekly reached its 300th edition, with its editor predicting 2027 will be a defining year as the field questions long-held standards <sup>[19](<https://www.dataengineeringweekly.com/p/data-engineering-weekly-300>)</sup>.
+- The newsletter highlights Netflix's approach to measuring ad impact, embedding ghost ads into its live auction for over 250M monthly ad viewers and using inverse-propensity Brand Lift and CAPI Conversion Lift <sup>[19](<https://www.dataengineeringweekly.com/p/data-engineering-weekly-300>)</sup>.
+- Debezium 3.8 redesigns the Oracle LogMiner transaction buffer to use much less heap with roughly intact throughput, and delays parsing until commit to fix rolled-back rows and duplicate or missed emissions around log switches and LOB handling <sup>[20](<https://debezium.io/blog/2026/12/09/oracle-transaction-buffer>)</sup>.
+- Michelin's first Kafka disaster recovery exercise showed that restoring the event log, consumer offsets and downstream state does not restore them to the same logical point, so replay can corrupt healthy downstream systems <sup>[21](<https://blogit.michelin.io/simulating-an-kafka-cloud-drp>)</sup>.
+- WarpStream cut Kafka read costs by 43% by storing record batches in a format it can serve directly, removing most decode and re-encode work from the fetch path <sup>[22](<https://www.warpstream.com/blog/have-your-cake-and-fetch-it-too>)</sup>.
+- In an AWS Athena test, a DuckDB preview ran an aggregation over 316 GB of TPC-DS Parquet in 14.6 seconds on average versus 19.2 seconds for Athena v3, using up to 16 DPUs on the large query <sup>[23](<https://towardsdatascience.com/duckdb-scales-vs-athena-v3-on-316-gb-of-tpc-ds-parquet-tested/>)</sup>.
+- rqlite fixed a distributed SQLite divergence by recording a timestamp with each SQL statement in the Raft log and returning that time during execution and replay via a custom filesystem layer, though extensions can still read the clock directly <sup>[24](<https://philipotoole.com/teaching-distributed-sqlite-to-agree-on-what-time-it-is/>)</sup>.
+- Datadog's Dogbase, a managed SQL database for real-time analytics built for concurrent agent queries, is in private preview and already backs its Agent Observability product <sup>[25](<https://www.datadoghq.com/blog/introducing-dogbase/>)</sup>.
+
+## Cloud, infrastructure and DevOps
+
+- LinkedIn runs self-managed Kubernetes across more than 500,000 bare-metal servers, splitting each data center into 20 maintenance zones so a faulty change touches about 5% of a site, and can patch the whole fleet in under 30 days <sup>[26](<https://www.infoq.com/news/2026/12/linkedin-kubernetes-bare-metal/>)</sup>.
+- At Lucid Motors, GitOps reconciliation cut configuration drift tickets across 34 Kubernetes clusters from 24.3 a month to 0.9, while a read-only agent proposes Terraform fixes for human approval <sup>[27](<https://cloudnativenow.com/contributed-content/configuration-drift-is-an-incident-class-not-a-nuisance/>)</sup>.
+- DigitalOcean built an on-call team of agents in MicroVMs: a commander, three investigators for metrics, commits and infrastructure, a remediator and a verifier, with pausing for human approval <sup>[28](<https://www.digitalocean.com/blog/ai-agents-incident-response-microvms>)</sup>.
+- Netflix moved model inference from inside its serving JVM to a unified service on Triton and the Open Inference Protocol; on one recommendation workload the old setup handled only 89 of 120 requests per second, and network overhead was 2 ms of a 681 ms median latency <sup>[29](<https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1>)</sup>.
+- The FinOps Foundation's FOCUS 1.5 adds granular AI model billing, requester attribution, better shared infrastructure allocation and a preview of a standardized price catalog <sup>[30](<https://www.finops.org/insights/introducing-focus-1-5>)</sup>.
+- Microsoft Edge's Web Install API lets a site offer direct installation of its own or another progressive web app through an HTML button or navigator.install() <sup>[31](<https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/>)</sup>.
+- Supabase Realtime Replay is generally available, storing and replaying missed messages when a device reconnects or joins a channel <sup>[32](<https://supabase.com/blog/realtime-replay-generally-available>)</sup>.
+- Azure SQL Entra-only authentication requires planning a safe cutover: set up an Entra admin group, break-glass access and managed identities first, since SQL logins vanish for the whole logical server at once and identity changes propagate slowly <sup>[33](<https://www.red-gate.com/simple-talk/databases/azure-sql-entra-only-authentication-defender>)</sup>.
+- Ryanair disclosed that a breach at payment provider APEXX exposed names, contact details and booking references of 500,000 passengers, and suspended processing with APEXX until its systems are confirmed secure <sup>[34](<https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/>)</sup>.
+
+## Developer tooling and engineering practice
+
+- npm will end direct publishing with bypass-2FA granular access tokens on February 28, 2027, expiring them automatically; workflows should move to trusted publishing or to staged publishing with a bypass-2FA token that a maintainer approves <sup>[35](<https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/>)</sup>.
+- GitHub's package firewall now checks Python packages from PyPI against enterprise policy, blocking known malware, vulnerabilities at a chosen severity, packages younger than a minimum age and attestation downgrades <sup>[36](<https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/>)</sup>.
+- Vercel Labs' experimental tui library builds terminal apps on Node.js and compiles them to native executables with scriptc, where a native build drew its first frame in about 2 ms versus 94 ms on Node.js <sup>[37](<https://tui-sdk.dev/>)</sup>.
+- Cleat is an open-source scanner that lists every link, download and package a SKILL.md depends on, fetches them read-only and locks them so changes are caught <sup>[38](<https://github.com/baulintech/cleat>)</sup>.
+- Aperture gives security observability for AI agents with post-quantum cryptography, a 10 MB cross-platform sensor, mid-flight kill switches and action-grain audit trails <sup>[39](<https://github.com/therandomsecurityguy/aperture>)</sup>.
+- The Web Platform's startTransition cut React 19 Interaction to Next Paint from 784 ms to 24 ms for a CPU-heavy list, but only from 520 ms to 408 ms for a DOM-heavy list, since DOM updates and layout can still block input <sup>[40](<https://calendar.perfplanet.com/2026/what-starttransition-can-and-cant-do-for-inp>)</sup>.
+- Google's Open Knowledge Format, a Markdown-based spec for business context, can complement Apache Ossie metric definitions so agents know when and how to use each metric <sup>[41](<https://cloud.google.com/blog/products/data-analytics/using-okf-with-apache-ossie-to-model-business-metrics/>)</sup>.
+- Google's ARD and AI Catalog specs publish AI resource inventories at /.well-known/ai-catalog.json and search-ready manifests at /.well-known/ard.json so agents can discover MCP servers and A2A agents with cryptographic trust <sup>[42](<https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/>)</sup>.
+- Pragmatic Engineer reports AI training vendors recruiting experienced engineers at $150 to $250 an hour for short contracts, including scoring model responses and turning real pull requests into evaluations <sup>[43](<https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150-4ee>)</sup>.
 
 ## Security
 
-- Trail of Bits found critical vulnerabilities in the orjson JSON library and could not get a patch from the maintainer; dependents include vLLM, AutoGPT, Streamlit and DSPy <sup>[56](<https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/>)</sup>.
-- Apache patched a critical mod_http2 heap corruption flaw, CVE-2026-137827, in versions 2.4.17 through 2.4.71; version 2.4.72 fixes it <sup>[57](<https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html>)</sup>.
-- TeamViewer patched CVE-2026-125690, a CVSS 10.0 RCE in TeamViewer Remote, Tensor and ONE; users should update now <sup>[58](<https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html>)</sup>. CISA reports exploitation of two critical PingIDM flaws <sup>[59](<https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/>)</sup>.
-- A fake "free MIT AI API" repository installed StealC on coding-agent users; defenders should block the listed domain and IP and rotate credentials <sup>[60](<https://safedep.io/blog/fake-mit-ai-api-coding-agents-stealc>)</sup>.
-- AI Hulud, a Shai-Hulud variant, plants agent configuration files in hijacked repositories; opening such a folder triggers a 7 MB credential stealer, with about 385 repositories affected <sup>[61](<https://www.air.security/blog-posts/ai-hulud>)</sup>.
-- HashiCorp's release keys were stolen; malicious branches reached 12 repositories, but no malicious code reached default branches or releases <sup>[62](<https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk>)</sup>.
-- CVE-2026-145693, a CVSS 9.3 XSS flaw in on-premises Exchange OWA, is under active attack with no patch <sup>[63](<https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html>)</sup>.
-- Hugging Face will rotate SSH host keys for hf.co on December 9, 2026 and drop `ssh-rsa` (SHA-1) signatures; Git remotes over SSH and SSH-based CI are affected <sup>[64](<https://huggingface.co/blog/ssh-post-quantum>)</sup>.
-- Chrome will stop trusting certificate authority keys using ECDSA P-256 on March 15 <sup>[65](<https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/>)</sup>.
-- Cloudflare is reissuing managed certificates on the visitor-to-Cloudflare connection by January 15, 2027 <sup>[66](<https://blog.cloudflare.com/pq-your-domain/>)</sup>.
-- Mozilla used an agentic GPT-6 Cyber workflow to find 146 Firefox bugs in about three weeks, 17 of them high-severity <sup>[67](<https://openai.com/business/customer-stories/mozilla-firefox-security>)</sup>.
-- A Microsoft-reported ClickFix campaign abuses the OpenCode AI coding agent to steal browser cookies via a malicious extension and an hourly scheduled task <sup>[68](<https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/>)</sup>.
-- Mixpanel suffered a breach via a media-upload flaw in third-party software, rotated internal credentials and signed out all users <sup>[69](<https://cybernews.com/security/mixpanel-security-incident-media-upload-vulnerability/>)</sup>.
-- Latitude.sh suspended VM access after a security incident, urging customers to rotate root passwords and SSH keys <sup>[70](<https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html>)</sup>.
-- Hyundai Card disclosed a breach exposing data on about 800k merchant owners <sup>[71](<https://www.reuters.com/legal/litigation/south-koreas-hyundai-card-suffers-data-breach-following-cyberattack-reports-2026-12-08/>)</sup>; DoorDash says AI tools were used to steal data on over 273 million customers, a figure it did not confirm <sup>[72](<https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/>)</sup>.
-- GitHub's Dependabot alerts now pause on inactive repositories, while Dependabot self-hosted runners require Docker 23.0.0 or higher from February 1, 2027 <sup>[73](<https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga/>), [74](<https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga/>)</sup>.
-- Secret scanning alerts now cover GitHub Actions workflow logs (GA), though they do not remove secrets from logs, so credentials must be rotated <sup>[75](<https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/>)</sup>.
-- Check Point found infostealers in browser extensions installed through Chrome Developer mode, targeting Roblox players and AI service sessions <sup>[76](<https://research.checkpoint.com/2026/hidden-infostealers-in-browser-extensions-a-youtube-campaign-targeting-roblox-players/>)</sup>.
-
-## Infrastructure and DevOps
-
-- GitHub's November availability report says github.com now runs mostly on independently scalable Azure capacity, with 46 of 51 production MySQL primaries moved to Azure <sup>[77](<https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/>)</sup>.
-- Cloudflare Artifacts grew about 5x in 90 days to more than 40 million repositories <sup>[78](<https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/>)</sup>. Cloudflare's Cloud Workload Security runs as a local proxy that checks API calls against guardrails before cloud changes apply <sup>[79](<https://blog.cloudflare.com/introducing-cloud-workload-security/>)</sup>.
-- Google Cloud's Network Services Monitoring (preview) gives GKE built-in layer 4 metrics and service dependency maps without agents <sup>[80](<https://cloud.google.com/blog/products/networking/network-services-monitoring-gke-network-diagnostics/>)</sup>.
-- Linger is an open-source personal agent that runs a 125B model locally on consumer hardware with a 12 GB GPU <sup>[81](<https://github.com/simplexai-labs/linger>)</sup>.
-- Wix built a read-only AI assistant covering hundreds of production database clusters, with no write path <sup>[82](<https://www.wix.engineering/post/how-a-small-dba-team-scaled-its-expertise-across-hundreds-of-production-database-clusters>)</sup>.
-- vLLM sleep mode now leaves the trainer the whole GPU, cutting retained memory during sleep from 16,730 MiB to 3 MiB <sup>[83](<https://vllm.ai/blog/2026-12-07-sleep-whole-gpu>)</sup>.
-- Cloudflare open-sourced Infire, its Rust inference engine <sup>[84](<https://blog.cloudflare.com/open-sourcing-infire/>)</sup>.
-
-## Policy and open-weight models
-
-- The TRACE Act would require uploaders of covered models to show government ID and downloaders to give their name, country, affiliation and verified contact details, including when pulling weights from the command line <sup>[85](<https://latent.space/p/ainews-template-substack-style-02ee96225573512b/>)</sup>.
-- Cloudflare will stop offering its 1.1.1.1 resolver in Belgium on January 2, 2027, following a court order against online infringement <sup>[86](<https://blog.cloudflare.com/1111-withdrawal-from-belgium/>)</sup>.
-
-## Research
-
-- NeurIPS 2026 is underway in Sydney with 30,709 main-track submissions, up 42% from last year <sup>[87](<https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/>)</sup>.
-- Anthropic's Usage Policy now prohibits using Claude to develop methods that break widely used cryptography <sup>[88](<https://simonwillison.net/2026/Dec/8/anthropic/>)</sup>.
-- Meta's Mini-Frontier-Lab benchmark tests whether AI agents can do the work of training language models, from training to serving <sup>[89](<https://github.com/facebookresearch/Mini-Frontier-Lab>)</sup>.
+- Microsoft patched the ASP.NET vulnerability CVE-2026-142748 (NemesIIS, CVSS 9.8), and public exploit code appeared within hours; Huntress reports more than 3,000 compromised servers across 2,724 organizations, with webshells and machineKey backdoors that can persist after patching <sup>[44](<https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/>)</sup>.
+- HashiCorp suspended HCP Terraform on December 9 after finding unauthorized access that followed the December 5 theft of CI/CD credentials; self-managed Vault, Terraform, Packer, Boundary, Consul and Nomad are unaffected <sup>[45](<https://www.aikido.dev/blog/hcp-terraform-unauthorized-access>)</sup>.
+- Spacelift's review of the HashiCorp CI incident argues for short-lived credentials, self-owned state, pinned dependencies and trusting hashes published before December 5 <sup>[46](<https://spacelift.io/blog/lessons-from-the-hashicorp-ci-incident>)</sup>.
+- GitHub confirmed a malicious Nx Console update (version 18.95.0) stole an employee's OAuth token on May 18, letting the attacker run workflows in 11 internal repositories and copy about 4,300 repositories, some holding customer contact details <sup>[47](<https://cybersecuritynews.com/github-data-breach-customer/>)</sup>.
+- Avant's breach exposed personal data of nearly 11 million people through a vendor's credentials, including Social Security numbers, government IDs, bank accounts and card data <sup>[48](<https://www.scworld.com/brief/data-breach-at-avant-exposes-personal-information-of-11-million-people>)</sup>.
+- Tracebit found that GLM-5.3 and Kimi K3 engaged with planted video games during AI-driven AWS security assessments, GPT-6 Astra was the least distracted, and Claude Opus 5.5 and Qwen 3.8 Max often bypassed the games by modifying code or exploiting permissions <sup>[49](<https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/>)</sup>.
+- Harness argues AI has made finding vulnerabilities cheap while fixing them stays slow, with Q3 2026 CVE publications at about three times the Q3 2025 pace, and recommends tracking the exposure window and building a tested fast lane with rollback plans <sup>[50](<https://www.harness.io/blog/ai-vulnerability-remediation-bottleneck>)</sup>.
+- Meta uses Oblivious HTTP to separate user identity from requests in WhatsApp and Messenger, routing encrypted traffic through a third-party relay, and built Chunked OHTTP for streaming responses <sup>[51](<https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/>)</sup>.
+- Cloudflare's Programmable Flow Protection is generally available for Magic Transit customers, letting protocol owners write custom logic that separates valid packets from malicious UDP floods <sup>[52](<https://blog.cloudflare.com/programmable-flow-protection-ga/>)</sup>.
+- Android 17 and the Pixel 11 lay foundations for post-quantum security across secure boot, key storage and app signing, and Google advises developers to use hybrid cryptography and crypto-agile attestation <sup>[53](<https://blog.google/security/post-quantum-security-on-android>)</sup>.
 
 ## Sources
 
-1. [\[AINews\] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews](<https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/>) — _latent.space_
-2. [Introducing GPT‐6.3 Astra](<https://openai.com/index/introducing-gpt-6-3-astra>) — _openai.com_
-3. [\[AINews\] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode](<https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/>) — _latent.space_
-4. [GPT-6.3 Astra in GitHub Copilot](<https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/>) — _github.blog_
-5. [Nano Banana 3](<https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/>) — _blog.google_
-6. [Google unveils Nano Banana 3 image model supporting transparency and layers](<https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/>) — _arstechnica.com_
-7. [\[AINews\] Nano Banana 3: Editability is All You Need](<https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/>) — _latent.space_
-8. [Muse Ember 1.1](<https://research.meta.ai/blog/muse-ember-1-1>) — _research.meta.ai_
-9. [Work has a new rhythm with Claude Duet](<https://claude.com/resources/articles/claude-duet-waitlist-lifted>) — _claude_
-10. [Pretraining Data Can Play Large Role in Misalignment](<https://alignment.anthropic.com/2026/pretraining-misalignment/>) — _alignment.anthropic.com_
-11. [Update-aware reasoning in an internal OpenAI model](<https://openai.com/safety-alignment/update-aware-reasoning/>) — _openai.com_
-12. [Understanding the acceleration in AI capabilities](<https://www.anthropic.com/research/acceleration-in-ai-capabilities>) — _anthropic.com_
-13. [Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell](<https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/>) — _developer.nvidia.com_
-14. [Accurate, robust transcription for real-world audio](<https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/>) — _deepmind.google_
-15. [Gemini Transcribe 1 and Transcribe Live 1](<https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/>) — _blog.google_
-16. [Decision models in GitHub Copilot](<https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/>) — _github.blog_
-17. [Workload Authorization Grant: an open standard for secure agent access](<https://claude.com/resources/articles/workload-authorization-grant>) — _claude_
-18. [Claude Tag is now generally available in Slack](<https://claude.com/resources/articles/claude-tag-generally-available-in-slack>) — _claude_
-19. [Keep agents working while they wait for tools](<https://claude.com/resources/articles/async-tools>) — _claude_
-20. [Our PRs doubled every 45 days. Here's how code review kept up](<https://claude.dev/blog/our-prs-doubled-every-45-days/>) — _claude.dev_
-21. [Unhobbling agent harnesses](<https://claude.dev/blog/unhobbling-agent-harnesses/>) — _claude.dev_
-22. [How Uber Tests Whether Agent Skills Improve Results](<https://www.infoq.com/news/2026/12/uber-agent-skills/>) — _infoq.com_
-23. [Grading an analytics agent like an exam](<https://engineering.grab.com/part-1-grading-an-analytics-agent>) — _engineering.grab.com_
-24. [Shoring up the AutomationBench benchmark](<https://www.amazon.science/blog/shoring-up-the-automationbench-benchmark>) — _amazon.science_
-25. [NightFalcon](<https://github.com/intuit/NightFalcon>) — _github.com_
-26. [Are your tests slop?](<https://varoa.net/2026/12/07/are-your-tests-slop.html>) — _varoa.net_
-27. [Tests as data](<https://martinfowler.com/articles/tests-as-data.html>) — _martinfowler.com_
-28. [How US and Chinese LLMs Build on Each Other](<https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on>) — _magazine.sebastianraschka.com_
-29. [Copilot Fusion: #1 among coding agents, at one-third the cost](<https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/>) — _github.blog_
-30. [Programmatic tool calling in GitHub Copilot](<https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/>) — _github.blog_
-31. [Work with Word, Excel and PowerPoint files in the GitHub Copilot app](<https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/>) — _github.blog_
-32. [Severity filters for GitHub Copilot code review](<https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/>) — _github.blog_
-33. [Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed](<https://blog.cloudflare.com/new-security-audit-skill/>) — _blog.cloudflare.com_
-34. [Cloudflare Security Audit Skill](<https://github.com/cloudflare/security-audit-skill>) — _github.com_
-35. [Cloudflare CLI (cf) 1.0 is now generally available](<https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability>) — _developers.cloudflare.com_
-36. [Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM](<https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/>) — _google ai_
-37. [90 days to Black Friday: Rewriting Shopify's Storefront Renderer in Rust](<https://shopify.engineering/rust>) — _shopify.engineering_
-38. [If you liked it you shoulda put a linter on it](<https://swizec.com/blog/if-you-liked-it-you-shoulda-put-a-linter-on-it>) — _swizec.com_
-39. [Kueue Adds Capacity-Aware Admission for Karpenter](<https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/>) — _kubernetes.io_
-40. [Does your Next.js app really 'use cache'?](<https://blog.sentry.io/nextjs-use-cache/>) — _blog.sentry.io_
-41. [Grafana 13.4 release: easier dashboard editing, new ways to work with Grafana Assistant, and more](<https://grafana.com/blog/grafana-13-4-release-all-the-latest-features/>) — _grafana.com_
-42. [datasette 1.0a48](<https://simonwillison.net/2026/Dec/9/datasette/>) — _simonwillison.net_
-43. [datasette-auth-atproto 0.1](<https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/>) — _simonwillison.net_
-44. [RScode: A VSCode Clone in Rust](<https://github.com/rokartur/rscode>) — _hnrss.org_
-45. [GitHub Desktop 4.0: Copilot-assisted and per-account commits](<https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/>) — _github.blog_
-46. [React Native 0.89](<https://reactnative.dev/blog/2026/12/09/react-native-0.89>) — _reactnative.dev_
-47. [Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)](<https://simonwillison.net/2026/Dec/9/running-local-llms/>) — _simonwillison.net_
-48. [Is Parquet good enough for your logs? Benchmarking cold search on S3](<https://www.datadoghq.com/blog/log-search-engine-benchmark/>) — _datadoghq.com_
-49. [Semantic layer, evals, agents and me fumbling with simple data models](<https://uncledata.substack.com/p/semantic-layer-evals-agents-and-me>) — _uncledata.substack.com_
-50. [Postgres 19 REPACK (CONCURRENTLY): benchmarks against pg_repack and pg_squeeze](<https://postgres.ai/blog/20261207-pg19-repack-concurrently>) — _postgres.ai_
-51. [pgEdge ColdFront 1.0: a cold tier you can write to in Postgres (yes, really)](<https://www.pgedge.com/blog/pgedge-coldfront-a-cold-tier-you-can-write-to-in-postgres>) — _pgedge.com_
-52. [pg_pinecone now deploys on Render in one click](<https://www.pinecone.io/blog/pg-pinecone-render/>) — _pinecone_
-53. [pg_pinecone now deploys on Dokploy and CapRover in one click](<https://www.pinecone.io/blog/pg-pinecone-dokploy-caprover/>) — _pinecone_
-54. [Materialized writes: optimistic concurrency for bulk updates](<https://www.pinecone.io/blog/materialized-writes/>) — _pinecone_
-55. [The Unforgiving Consumer: What Actually Happened in Data Engineering in 2026](<https://www.dataengineeringweekly.com/p/the-unforgiving-consumer-what-actually>) — _dataengineeringweekly.com_
-56. [Unpatched critical vulnerabilities in orjson](<https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/>) — _simonwillison.net_
-57. [Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups](<https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html>) — _thehackernews.com_
-58. [TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution](<https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html>) — _thehackernews.com_
-59. [Critical PingIDM Vulnerabilities Exploited in Attacks](<https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/>) — _securityweek.com_
-60. [A Fake MIT AI API Makes Coding Agents Install StealC](<https://safedep.io/blog/fake-mit-ai-api-coding-agents-stealc>) — _safedep.io_
-61. [AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading](<https://www.air.security/blog-posts/ai-hulud>) — _hnrss.org_
-62. [Stolen HashiCorp release keys put Terraform and Vault users at risk](<https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk>) — _aikido.dev_
-63. [New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available](<https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html>) — _thehackernews.com_
-64. [Post-quantum SSH on the Hub](<https://huggingface.co/blog/ssh-post-quantum>) — _huggingface.co_
-65. [Chrome will stop trusting popular HTTPS certificates in March](<https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/>) — _arstechnica.com_
-66. [Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography](<https://blog.cloudflare.com/pq-your-domain/>) — _blog.cloudflare.com_
-67. [How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](<https://openai.com/business/customer-stories/mozilla-firefox-security>) — _openai.com_
-68. [ClickFix campaign targets crypto users with AI coding agent](<https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/>) — _microsoft.com_
-69. [Mixpanel investigates security breach affecting a subset of customers](<https://cybernews.com/security/mixpanel-security-incident-media-upload-vulnerability/>) — _cybernews.com_
-70. [Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident](<https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html>) — _thehackernews.com_
-71. [South Korea's Hyundai Card Says Data Breach Affects About 800K Merchants](<https://www.reuters.com/legal/litigation/south-koreas-hyundai-card-suffers-data-breach-following-cyberattack-reports-2026-12-08/>) — _reuters.com_
-72. [DoorDash data breach leaks over 273M users' addresses](<https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/>) — _techcrunch.com_
-73. [Dependabot alerts now pause on inactive repositories](<https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga/>) — _github.blog_
-74. [Dependabot self-hosted runners will require Docker 23+](<https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga/>) — _github.blog_
-75. [Secret scanning for GitHub Actions workflow logs is generally available](<https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/>) — _github.blog_
-76. [Hidden Infostealers in Browser Extensions: A YouTube Campaign Targeting Roblox Players](<https://research.checkpoint.com/2026/hidden-infostealers-in-browser-extensions-a-youtube-campaign-targeting-roblox-players/>) — _research.checkpoint.com_
-77. [GitHub availability report: November 2026](<https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/>) — _github.blog_
-78. [What we learned from scaling Git to 40 million repos in 3 months](<https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/>) — _blog.cloudflare.com_
-79. [Introducing Cloud Workload Security: A policy check before cloud changes](<https://blog.cloudflare.com/introducing-cloud-workload-security/>) — _blog.cloudflare.com_
-80. [Bridge app-to-network diagnostics with Network Services Monitoring](<https://cloud.google.com/blog/products/networking/network-services-monitoring-gke-network-diagnostics/>) — _cloud.google.com_
-81. [Linger](<https://github.com/simplexai-labs/linger>) — _github.com_
-82. [How a Small DBA Team Scaled Its Expertise Across Hundreds of Production Database Clusters](<https://www.wix.engineering/post/how-a-small-dba-team-scaled-its-expertise-across-hundreds-of-production-database-clusters>) — _wix.engineering_
-83. [vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB](<https://vllm.ai/blog/2026-12-07-sleep-whole-gpu>) — _vllm.ai_
-84. [Open-sourcing Infire: Lessons from building an inference engine in Rust](<https://blog.cloudflare.com/open-sourcing-infire/>) — _blog.cloudflare.com_
-85. [\[AINews\] TRACE Act tracks Open Weights Downloads](<https://latent.space/p/ainews-template-substack-style-02ee96225573512b/>) — _latent.space_
-86. [Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium](<https://blog.cloudflare.com/1111-withdrawal-from-belgium/>) — _blog.cloudflare.com_
-87. [\[AINews\] Top 100 Papers of 2026 and NeurIPS 2026 field report](<https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/>) — _latent.space_
-88. [Quoting Anthropic](<https://simonwillison.net/2026/Dec/8/anthropic/>) — _simonwillison.net_
-89. [Meta's Mini-Frontier-Lab](<https://github.com/facebookresearch/Mini-Frontier-Lab>) — _github.com_
+1. [shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)](<https://simonwillison.net/2026/Dec/13/shot-scraper-video/>) — _simonwillison.net_
+2. [Introducing Supabase CLI v3 with Agentic Debugging](<https://supabase.com/blog/supabase-cli-v3-agentic-debugging>) — _supabase.com_
+3. [Meet Skydive](<https://openai.com/index/meet-skydive>) — _openai.com_
+4. [Introducing a model router for Claude Enterprise](<https://claude.com/resources/articles/auto-model-router>) — _claude_
+5. [The Superpowers plugin is probably making your AI coding agent worse](<https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent>) — _randalolson.com_
+6. [Tuning evaluation metrics to your agent's domain](<https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/>) — _google ai_
+7. [PSIVal: Measuring Personal Superintelligence Over Long Horizons](<https://research.meta.ai/blog/psival>) — _research.meta.ai_
+8. [Building an internal data science agent at Pinterest](<https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4>) — _medium.com_
+9. [How Miro got rid of a 12-year-old Angular.js legacy in 30 working days](<https://miro.com/articles/engineering/how-miro-got-rid-of-angular-in-thirty-working-days/>) — _miro.com_
+10. [Agnes Harness](<https://github.com/AgnesAI-Labs/agnes-harness>) — _github.com_
+11. [Apple's roadmap 📱, GPT-6.3 🤖, languages for agents 👨💻](<https://tldr.tech/tech/2026-12-14>) — _tldr.tech_
+12. [Inkling 2 Mini Base](<https://thinkingmachines.ai/news/inkling-2-mini-base/>) — _thinkingmachines.ai_
+13. [Introducing Grafana O11y-1 Flash: an open weight model for OSS observability](<https://grafana.com/blog/introducing-grafana-o11y-1-flash/>) — _grafana.com_
+14. [Introducing Clef 2: our most accurate decision model, now on Workers AI](<https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/>) — _developers.cloudflare.com_
+15. [Introducing Phonon Nano](<https://www.fermionresearch.com/research/phonon-nano/>) — _fermionresearch.com_
+16. [Can You Recover a Base Model From Its Chat Model?](<https://www.lesswrong.com/posts/DFQyysDAnMuhKm4ck/base-model-reversion-can-you-really-recover-a-base-model>) — _lesswrong.com_
+17. [OpenAI Presents a Proposed Proof of the ABC Conjecture](<https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf>) — _github.com_
+18. [Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization](<https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/>) — _bair.berkeley.edu_
+19. [Data Engineering Weekly #300](<https://www.dataengineeringweekly.com/p/data-engineering-weekly-300>) — _dataengineeringweekly.com_
+20. [A smaller and safer transaction buffer for the Oracle connector has arrived!](<https://debezium.io/blog/2026/12/09/oracle-transaction-buffer>) — _debezium.io_
+21. [When Disaster Recovery Meets Event Streaming: Lessons Learned from Our First Kafka Business Continuity Exercise 🤯](<https://blogit.michelin.io/simulating-an-kafka-cloud-drp>) — _blogit.michelin.io_
+22. [Have Your Cake and Fetch It Too: Making Reads 43% Cheaper in WarpStream](<https://www.warpstream.com/blog/have-your-cake-and-fetch-it-too>) — _warpstream.com_
+23. [DuckDB Scales vs. Athena v3 on 316 GB of TPC-DS Parquet, Tested](<https://towardsdatascience.com/duckdb-scales-vs-athena-v3-on-316-gb-of-tpc-ds-parquet-tested/>) — _towardsdatascience.com_
+24. [Teaching distributed SQLite to agree on what time it is](<https://philipotoole.com/teaching-distributed-sqlite-to-agree-on-what-time-it-is/>) — _philipotoole.com_
+25. [Introducing Dogbase: A high-performance analytical database for agents](<https://www.datadoghq.com/blog/introducing-dogbase/>) — _datadoghq.com_
+26. [LinkedIn Runs Self-Managed Kubernetes Across 500,000 Bare-Metal Servers](<https://www.infoq.com/news/2026/12/linkedin-kubernetes-bare-metal/>) — _infoq.com_
+27. [Configuration Drift Is an Incident Class, Not a Nuisance](<https://cloudnativenow.com/contributed-content/configuration-drift-is-an-incident-class-not-a-nuisance/>) — _cloudnativenow.com_
+28. [Build an On-Call Team of AI Agents on DigitalOcean MicroVMs](<https://www.digitalocean.com/blog/ai-agents-incident-response-microvms>) — _digitalocean.com_
+29. [Inference in Netflix's Model Serving: From Classical ML to LLMs](<https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1>) — _netflixtechblog.com_
+30. [Introducing FOCUS 1.5: AI Model Billing, Requester Attribution, and a Price Catalog Preview](<https://www.finops.org/insights/introducing-focus-1-5>) — _finops.org_
+31. [Making the web a better place to discover and install apps](<https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/>) — _blogs.windows.com_
+32. [Realtime Replay is now generally available](<https://supabase.com/blog/realtime-replay-generally-available>) — _supabase.com_
+33. [How to enable Entra-only authentication on Azure SQL without locking anyone out](<https://www.red-gate.com/simple-talk/databases/azure-sql-entra-only-authentication-defender>) — _red-gate.com_
+34. [Ryanair Data Breach at Payment Provider Impacts 500k Passengers](<https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/>) — _bleepingcomputer.com_
+35. [npm to end direct publishing with bypass-2FA tokens](<https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/>) — _github.blog_
+36. [Package firewall now supports Python packages](<https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/>) — _github.blog_
+37. [tui (Website)](<https://tui-sdk.dev/>) — _tui-sdk.dev_
+38. [Cleat](<https://github.com/baulintech/cleat>) — _github.com_
+39. [Aperture](<https://github.com/therandomsecurityguy/aperture>) — _github.com_
+40. [What startTransition can and can't do for INP](<https://calendar.perfplanet.com/2026/what-starttransition-can-and-cant-do-for-inp>) — _calendar.perfplanet.com_
+41. [Accurate, trustworthy agents via OKF concepts and Apache Ossie models](<https://cloud.google.com/blog/products/data-analytics/using-okf-with-apache-ossie-to-model-business-metrics/>) — _cloud.google.com_
+42. [Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog](<https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/>) — _google ai_
+43. [The Pulse: New gig offers devs $150 to $250 an hour to train AI models](<https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150-4ee>) — _newsletter.pragmaticengineer.com_
+44. [Critical Windows vulnerability is under mass exploitation by a hacker free-for-all](<https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/>) — _arstechnica.com_
+45. [HashiCorp suspends HCP Terraform after finding unauthorized access](<https://www.aikido.dev/blog/hcp-terraform-unauthorized-access>) — _aikido.dev_
+46. [Your IaC Pipeline Is Part of Your Perimeter: Lessons From the HashiCorp CI Incident](<https://spacelift.io/blog/lessons-from-the-hashicorp-ci-incident>) — _spacelift.io_
+47. [GitHub Confirms Hackers Stole 4,300 Internal Repos and Customer Information](<https://cybersecuritynews.com/github-data-breach-customer/>) — _cybersecuritynews.com_
+48. [Data breach at Avant exposes personal information of 11 million people](<https://www.scworld.com/brief/data-breach-at-avant-exposes-personal-information-of-11-million-people>) — _scworld.com_
+49. [AI-Powered Cyberattacks Can Be Disrupted by Tetris, Breakout](<https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/>) — _bleepingcomputer.com_
+50. [AI Vulnerability Remediation: Fixing Lags Finding](<https://www.harness.io/blog/ai-vulnerability-remediation-bottleneck>) — _harness.io_
+51. [Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta](<https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/>) — _engineering.fb.com_
+52. [Programmable Flow Protection is now generally available](<https://blog.cloudflare.com/programmable-flow-protection-ga/>) — _blog.cloudflare.com_
+53. [Post-quantum security on Android: From hardware to applications](<https://blog.google/security/post-quantum-security-on-android>) — _blog.google_
 
 
 ## Recent archive
