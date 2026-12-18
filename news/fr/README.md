@@ -1,11 +1,12 @@
 # Tech Brief — Archive
 
-<sub>181 digests quotidiens archivés · du plus récent au plus ancien.</sub>
+<sub>182 digests quotidiens archivés · du plus récent au plus ancien.</sub>
 
 ### Décembre 2026
 
 | Date | Jour | |
 |:--|:--|--:|
+| `2026-12-17` | Jeudi | [Lire →](2026-12-17.md) |
 | `2026-12-16` | Mercredi | [Lire →](2026-12-16.md) |
 | `2026-12-15` | Mardi | [Lire →](2026-12-15.md) |
 | `2026-12-13` | 🗓️ Récap hebdo | [Lire →](2026-12-13.md) |
