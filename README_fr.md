@@ -8,34 +8,16 @@
 > _Mis à jour 2×/jour · archive complète conservée dans le dépôt._
 > 🇬🇧 [English version](README.md)
 
-### Dernier digest — 2026-12-19
-<sub>mis à jour le 20 décembre 2026 à 00:00</sub>
+### Dernier digest — 2026-12-20
+<sub>mis à jour le 20 décembre 2026 à 12:00</sub>
 
-## Modèles et assistants IA
+## Outils de développement et données
 
-- Le GPT-Live-1.2 d'OpenAI surpasserait selon certaines informations les modèles live concurrents sur les benchmarks, à la suite d'une avalanche de sorties de concurrents ces trois derniers jours <sup>[1](<https://latent.space/p/ainews-gpt-live-1-2/>)</sup>.
-- Le Gemini 4 Live de Google annonce un délai de 0,39 s avant le premier son, soit plus de trois fois plus rapide que le précédent 3.8 Live, avec une vidéo proactive et un effort de raisonnement supérieur optionnel <sup>[1](<https://latent.space/p/ainews-gpt-live-1-2/>)</sup>.
-- Le Gemini Live Duplex 1 de Google a pris la première place de l'Artificial Analysis Speech-to-Speech Index (90.9), et le modèle de production Live 1 a été lancé avec plus de 70 langues et plus de 2 000 voix <sup>[1](<https://latent.space/p/ainews-gpt-live-1-2/>)</sup>.
-- L'Inkling Interaction de Thinking Machines (410 Md de paramètres au total, 11,6 Md actifs) peut tenir une conversation tout en coordonnant des appels d'outils et des tâches en arrière-plan, disponible en aperçu gratuit sur un terrain de jeu américain, avec un accès API prévu <sup>[1](<https://latent.space/p/ainews-gpt-live-1-2/>)</sup>.
-- La synthèse de Sebastian Raschka couvre les transformeurs en boucle, Qwen4 sur le DGX Spark et l'écart avec les modèles à poids ouverts, en recensant les récentes sorties de LLM à poids ouverts ainsi que les développements propriétaires <sup>[2](<https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4>)</sup>.
-- Un rappel de bytebytego présente les grandes familles de modèles de huit laboratoires d'IA, couvrant les LLM qui lisent et écrivent du texte et du code, ainsi que des modèles d'autres catégories <sup>[3](<https://blog.bytebytego.com/p/ep237-top-ai-lab-model-families>)</sup>.
-
-## Ingénierie des données et analytique pour l'IA
-
-- dbt soutient que les données non structurées, comme les transcriptions d'appels, les tickets de support et les interactions CRM, doivent être modélisées, testées et gouvernées au sein du DAG, au même titre que les données structurées <sup>[4](<https://www.getdbt.com/blog/unstructured-data-ai-dag>)</sup>.
-- Une enquête BARC de 2026 citée par dbt indique que 70 % des responsables données et IA estiment que moins de la moitié de leurs données non structurées sont découvrables et exploitables pour l'IA ou l'analytique <sup>[4](<https://www.getdbt.com/blog/unstructured-data-ai-dag>)</sup>.
-
-## Pratiques des développeurs et adoption de l'IA
-
-- Maciej Cegłowski rapporte une nette fracture lors d'un sommet sur l'IA : les participants qui utilisaient des assistants de codage IA étaient pleinement convaincus que l'IA est transformatrice, tandis que les participants des sciences humaines et sociales, qui ne l'avaient utilisée qu'en mode texte, étaient plus enclins à la juger surfaite, et débattre à travers cette fracture s'est avéré difficile <sup>[5](<https://simonwillison.net/2026/Dec/19/maciej-ceglowski/>)</sup>.
+- Un article en coulisses explique comment datasette.io fonctionne grâce à Datasette, y compris le nouveau calendrier de l'Avent et la manière dont les pages de transcription vidéo sont construites avec MacWhisper et Claude Code <sup>[1](<https://simonwillison.net/2026/Dec/19/datasette-io/>)</sup>. Il présente également le modèle d'architecture « Baked Data » utilisé pour le site <sup>[1](<https://simonwillison.net/2026/Dec/19/datasette-io/>)</sup>.
 
 ## Sources
 
-1. [\[AINews\] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod](<https://latent.space/p/ainews-gpt-live-1-2/>) — _latent.space_
-2. [Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap](<https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4>) — _magazine.sebastianraschka.com_
-3. [EP237: Top AI Lab Model Families](<https://blog.bytebytego.com/p/ep237-top-ai-lab-model-families>) — _blog.bytebytego.com_
-4. [Unstructured data is your killer AI feature. Here's why it belongs in your DAG.](<https://www.getdbt.com/blog/unstructured-data-ai-dag>) — _dbt.com_
-5. [Quoting Maciej Cegłowski](<https://simonwillison.net/2026/Dec/19/maciej-ceglowski/>) — _simonwillison.net_
+1. [How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)](<https://simonwillison.net/2026/Dec/19/datasette-io/>) — _simonwillison.net_
 
 
 ## Archive récente
