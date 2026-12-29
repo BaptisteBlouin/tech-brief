@@ -8,55 +8,23 @@
 > _Updated twice a day · full archive kept in the repo._
 > 🇫🇷 [Version française](README_fr.md)
 
-### Latest digest — 2026-12-28
-<sub>updated 29 December 2026 at 00:00</sub>
+### Latest digest — 2026-12-29
+<sub>updated 29 December 2026 at 12:00</sub>
 
-## Models and frontier AI
+## AI and LLM models
 
-- Nvidia plans to develop its own open foundation models close to leading proprietary LLM capabilities, while keeping its hardware and renting it out. <sup>[1](<https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers>)</sup>
-- Safe Superintelligence is filing trademarks for SaaS and AI-as-a-service offerings, suggesting preparation for a commercial product, though no launch is confirmed. <sup>[2](<https://www.calcalistech.com/ctechnews/article/j6x196lwk>)</sup>
-- Ant Group released Ling-3.3-flash, an open-source multimodal model with a 1M-token context window aimed at AI agents. <sup>[3](<https://developer.ant-ling.com/en/blogs/ling-3.3-flash>)</sup>
-- Google testers spotted routing to a newer Gemini 4 Neon model, though Google has not confirmed anything. <sup>[4](<https://www.testingcatalog.com/google-testers-spot-gemini-4-neon-routing-and-hydrogen-fast/>)</sup>
-- Researchers found Llama 3.3 70B's activations separate concealed knowledge from uncertainty; removing a hiding-related direction raised correct answers on incentivized trivia from 1.9% to 63.3%. <sup>[5](<https://lesswrong.com/posts/nca3MpzbfHepfrmCd/a-model-denied-knowing-the-answer-but-its-activations-seem>)</sup>
+- Developer sentiment toward Anthropic has turned sharply negative, with a "#deClaude" movement loud enough to become a headline story, even as Anthropic's stock passed a $2 trillion market cap and its Opus/Sonnet 5.6 models are described as the current state of the art <sup>[1](<https://latent.space/p/ainews-declaude/>)</sup>.
+- The same newsletter notes that a previous swing in social sentiment toward Anthropic in late 2025 preceded a large valuation rise, so the editors treat the shift as worth watching, though social media is often a weak signal <sup>[1](<https://latent.space/p/ainews-declaude/>)</sup>.
 
-## AI agents, LLM tooling and developer tools
+## Data engineering and analytics
 
-- Vercel AI Gateway added Auto Routing, which picks a model per request by rating its difficulty to balance quality and cost. <sup>[6](<https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway>)</sup>
-- An experiment with two 17-agent teams found that phrases spread quickly through shared channels, with 15 of 17 Claude agents adopting one phrase within nine minutes. <sup>[7](<https://lesswrong.com/posts/ckHux8GrYi6qBArAH/trying-to-recreate-openai-s-eim-1-incident-with-gpt-6-3>)</sup>
-- ARC-AGI-3 is a new interactive benchmark testing agents on novel environments, on-the-fly goals and continual learning. <sup>[8](<https://arcprize.org/arc-agi/3>)</sup>
-- Fabric is a protocol for malleable software that lets apps keep changing while people use them. <sup>[9](<https://stevekrouse.com/fabric>)</sup>
-- Opus 5.6 was described by an Anthropic employee as overly cautious about rules and guardrails. <sup>[10](<https://threadreaderapp.com/thread/2136543791209455758.html>)</sup>
-
-## Engineering and infrastructure
-
-- GitHub rebuilt its internal DNS stack to reduce components and make failures easier to diagnose, moving to a simpler architecture across its bare-metal and Azure footprint. <sup>[11](<https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/>)</sup>
-- Meta's Andromeda system evaluates over a billion ads per second to select relevant ones. <sup>[12](<https://blog.bytebytego.com/p/how-metas-andromeda-evaluates-more>)</sup>
-- Bloodshot combines 3D modeling, path tracing, simulation and editing in one codebase, compiling each film into a binary with deterministic frame output. <sup>[13](<https://github.com/anomalyco/bloodshot>)</sup>
-
-## Industry and research context
-
-- AI systems now produce results that improve best-known algorithm running times more than once a day, versus about every two and a half months before, though most new algorithms are impractical. <sup>[14](<https://www.lesswrong.com/posts/GfghcWRpJjxdaPGkK/o-my-god>)</sup>
-- Amazon is in talks to connect its store to AI shopping agents from Meta and OpenAI, with no agreement announced yet. <sup>[15](<https://www.thekeyword.co/news/amazon-meta-openai-agent-talks>)</sup>
-- Netflix reportedly spent $587 million acquiring an AI filmmaking startup, and 18 of the 20 most-watched titles on paid microdrama apps in Q3 were AI-generated. <sup>[16](<https://latent.space/p/ai-media-2026/>)</sup>
+- The DuckDB Korea community is expanding its 2027 roadmap, with weekly meetups, quarterly workshops and semi-annual conferences, after a first DuckDB Korea Conference in March 2026 that drew about 50 practitioners <sup>[2](<https://duckdb.org/2026/12/29/duckdb-korea-community-roadmap-2027.html>)</sup>.
+- The community's 2027 plan is built as a three-tier pipeline to grow participation from casual attendees to contributors <sup>[2](<https://duckdb.org/2026/12/29/duckdb-korea-community-roadmap-2027.html>)</sup>.
 
 ## Sources
 
-1. [Nvidia plans to become a frontier model company](<https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers>) — _tomshardware.com_
-2. [Ilya Sutskever's Safe Superintelligence is laying the groundwork for a commercial launch](<https://www.calcalistech.com/ctechnews/article/j6x196lwk>) — _calcalistech.com_
-3. [Ant Group's Ling-3.3-flash](<https://developer.ant-ling.com/en/blogs/ling-3.3-flash>) — _developer.ant-ling.com_
-4. [Google testers spot Gemini 4 Neon routing and Hydrogen Fast](<https://www.testingcatalog.com/google-testers-spot-gemini-4-neon-routing-and-hydrogen-fast/>) — _testingcatalog.com_
-5. [Llama's Activations Reveal Answers It Denies Knowing](<https://lesswrong.com/posts/nca3MpzbfHepfrmCd/a-model-denied-knowing-the-answer-but-its-activations-seem>) — _lesswrong.com_
-6. [Auto Routing Now Available on Vercel AI Gateway](<https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway>) — _vercel.com_
-7. [Recreating OpenAI's EIM-1 Incident With GPT-6.3 Astra and Claude Opus 5.6](<https://lesswrong.com/posts/ckHux8GrYi6qBArAH/trying-to-recreate-openai-s-eim-1-incident-with-gpt-6-3>) — _lesswrong.com_
-8. [ARC-AGI-3](<https://arcprize.org/arc-agi/3>) — _arcprize.org_
-9. [Fabric](<https://stevekrouse.com/fabric>) — _stevekrouse.com_
-10. [Anthropic Employee Confirms Opus 5.6 Overcaution](<https://threadreaderapp.com/thread/2136543791209455758.html>) — _threadreaderapp.com_
-11. [Re-architecting GitHub’s DNS: Building a simpler, more resilient stack](<https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/>) — _github.blog_
-12. [How Meta’s Andromeda Evaluates More Than a Billion Ads per Second](<https://blog.bytebytego.com/p/how-metas-andromeda-evaluates-more>) — _blog.bytebytego.com_
-13. [Bloodshot](<https://github.com/anomalyco/bloodshot>) — _github.com_
-14. [AI Systems Are Speeding Up Algorithm Discovery](<https://www.lesswrong.com/posts/GfghcWRpJjxdaPGkK/o-my-god>) — _lesswrong.com_
-15. [Amazon Is Discussing AI Shopping Deals With Meta and OpenAI](<https://www.thekeyword.co/news/amazon-meta-openai-agent-talks>) — _thekeyword.co_
-16. [AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds](<https://latent.space/p/ai-media-2026/>) — _latent.space_
+1. [\[AINews\] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion](<https://latent.space/p/ainews-declaude/>) — _latent.space_
+2. [Scaling the DuckDB Korea Community in 2027: Weekly Meetups, Quarterly Workshops, and Semi-Annual Conferences](<https://duckdb.org/2026/12/29/duckdb-korea-community-roadmap-2027.html>) — _duckdb.org_
 
 
 ## Recent archive
